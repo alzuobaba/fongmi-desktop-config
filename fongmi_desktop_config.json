@@ -1,0 +1,48 @@
+{
+  "spider": "",
+  "wallpaper": "https://picsum.photos/1280/720/?blur=2",
+  "logo": "",
+  "notice": "FongMi TV Desktop 配置 — 放 GitHub 或本地使用。源: 豆瓣+直播+本地",
+  "sites": [
+    {
+      "key": "douban",
+      "name": "🔥 豆瓣电影",
+      "type": 3,
+      "api": "csp_DoubanGuard",
+      "searchable": 1,
+      "changeable": 0,
+      "filterable": 1
+    },
+    {
+      "key": "push_agent",
+      "name": "📽 推送播放",
+      "type": 3,
+      "api": "csp_PushAgent",
+      "searchable": 0,
+      "changeable": 0,
+      "filterable": 0
+    },
+    {
+      "key": "kanqiu",
+      "name": "🌐 体育直播",
+      "type": 3,
+      "api": "csp_KanqiuGuard",
+      "searchable": 0,
+      "filterable": 0
+    },
+    {
+      "key": "wogg",
+      "name": "💓 玩偶 (骨架)",
+      "type": 3,
+      "api": "csp_WoggGuard",
+      "searchable": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "lives": [
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "https://gh.llkk.cc/https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"
+  ],
+  "rules": []
+}
